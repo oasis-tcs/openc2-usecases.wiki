@@ -12,7 +12,8 @@ Anyone interested in interoperability testing any OpenC2 endpoint for any scenar
 their name and area of interest here, to discover others interested in the same topics and to coordinate
 test activities. 
 
-* Dave and/or HII goes here since he set up this page so he gets first dibs
+* DaveK and/or NSA goes here since he set up this page so he gets first dibs
+* DaveL and/or HII goes here since they have done the most
 * Duncan Sparrell, [@sparrell](https://github.com/sparrell), sFractal Consulting
    * BlinkyHaha (https://github.com/sparrell/BlinkyHaHa) is 
       - blinky (IoT "Hello World" to blink a light) 
