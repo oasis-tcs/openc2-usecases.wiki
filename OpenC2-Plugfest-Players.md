@@ -12,7 +12,7 @@ Anyone interested in interoperability testing any OpenC2 endpoint for any scenar
 their name and area of interest here, to discover others interested in the same topics and to coordinate
 test activities. 
 
-* Duncan Sparrell, sFractal Consulting
+* Duncan Sparrell (@sparrell), sFractal Consulting
    * BlinkyHaha (https://github.com/sparrell/BlinkyHaHa) is 
       - blinky (IoT "Hello World" to blink a light) 
       - haha (Http Api Helloworld openc2 Actuator, the "Hello World" of OpenC2)
