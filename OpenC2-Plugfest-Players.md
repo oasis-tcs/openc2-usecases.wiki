@@ -12,7 +12,7 @@ Anyone interested in interoperability testing any OpenC2 endpoint for any scenar
 their name and area of interest here, to discover others interested in the same topics and to coordinate
 test activities. 
 
-* Dave Kemp [@davaya](https://github.com/davaya), National Security Agency
+* David Kemp [@davaya](https://github.com/davaya), National Security Agency
     * Schema templates for Actuator Profiles, developer tutorial
     * Schema processing software ([Python](https://pypi.org/project/jadn))
 * DaveL and/or HII goes here since they have done the most
