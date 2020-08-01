@@ -13,7 +13,10 @@ their name and area of interest here, to discover others interested in the same 
 test activities. 
 
 * David Kemp [@davaya](https://github.com/davaya), National Security Agency
-    * Schema templates for Actuator Profiles, developer tutorial
+    * [Developer tutorial](https://github.com/oasis-tcs/openc2-usecases/tree/master/SBOM-PoC/Schemas) for Actuator Profiles:
+        - Template for actuator profiles
+        - Schema for an example actuator
+        - Test messages for example actuator 
     * Schema processing software ([Python](https://pypi.org/project/jadn))
 * DaveL and/or HII goes here since they have done the most
 * Duncan Sparrell, [@sparrell](https://github.com/sparrell), sFractal Consulting
