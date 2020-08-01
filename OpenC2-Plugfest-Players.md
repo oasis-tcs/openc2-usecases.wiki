@@ -13,7 +13,7 @@ their name and area of interest here, to discover others interested in the same 
 test activities. 
 
 * David Kemp [@davaya](https://github.com/davaya), National Security Agency
-    * [Developer tutorial](https://github.com/oasis-tcs/openc2-usecases/tree/master/SBOM-PoC/Schemas) for Actuator Profiles:
+    * [Developer worksheet](https://github.com/oasis-tcs/openc2-usecases/tree/master/SBOM-PoC/Schemas) for Actuator Profiles:
         - Template for actuator profiles
         - Schema for an example actuator
         - Test messages for example actuator 
